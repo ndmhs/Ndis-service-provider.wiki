@@ -7,3 +7,5 @@ SDA offers accessible and purpose-built housing designed to enhance independence
 For more , goto https://ndmhs.com.au/supported-disability-accommodation-sda-explained/
 
 ![Accessible SDA with support from NDIS support providers and NDIS coordinators, fostering independence and inclusivity.](https://ndmhs.com.au/wp-content/uploads/2024/11/SDA_Supported-disability-Accomodation-1024x579.png)
+
+Supported Disability Accommodation, SDA housing options, NDIS SDA services, SDA eligibility criteria, NDIS supported housing, Specialist Disability Accommodation, SDA funding, SDA homes for participants, SDA support services, Accessible housing for disabilities, NDIS SDA providers, SDA plan review support, Customized SDA housing, NDIS SDA coordinator assistance, SDA homes near me, NDIS SDA funding application, SDA support providers, Independent living with SDA, NDIS SDA housing benefits, Disability housing with NDIS,
