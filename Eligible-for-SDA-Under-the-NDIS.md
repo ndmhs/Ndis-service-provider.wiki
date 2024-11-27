@@ -1,0 +1,3 @@
+**[speciality disability acommodation](https://ndmhs.com.au/how-to-determine-if-youre-eligible-for-sda-under-the-ndis/)** is a critical support under the NDIS (National Disability Insurance Scheme) for individuals with extreme functional impairments or very high support needs. SDA provides funding for specially designed housing that enables participants to live more independently and access necessary supports. To determine if you are eligible for SDA, it is essential to work closely with an NDIS coordinator and an NDIS support provider who can guide you through the process.
+
+![](https://ndmhs.com.au/wp-content/uploads/2024/11/How-to-Determine-if-Youre-Eligible-for-SDA-Under-the-NDIS-1-1-1024x579.png)
