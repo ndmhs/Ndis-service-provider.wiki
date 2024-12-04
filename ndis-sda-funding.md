@@ -1,0 +1,3 @@
+
+Securing [ndis sda funding](https://ndmhs.com.au/steps-to-secure-ndis-sda-funding-a-participants-guide/) involves working with an NDIS support provider to understand eligibility, obtaining assessments, and collaborating with an NDIS coordinator to submit documentation during your plan review. Once approved, choose a registered SDA provider and transition with ongoing support to ensure the accommodation meets your needs effectively.
+![Illustration of a joyful person celebrating successful NDIS SDA funding with the support of NDIS support providers and coordinators.](https://ndmhs.com.au/wp-content/uploads/2024/11/Successful-NDIS-SDA-Funding-1024x579.png)
